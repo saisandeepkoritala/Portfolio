@@ -175,73 +175,62 @@ export const stats = [
 ];
 
 export const resume = [
-  // {
-  //   id:5,
-  //   category: 'experience',
-  //   icon: <FaBriefcase />,
-  //   year:'2024 - Present',
-  //   title:'Full Stack Developer',
-  //   desc:'Currently working as a Full Stack Developer at Deutsche Bank, focusing on developing and maintaining web applications using Node.js and React.js. Collaborating with cross-functional teams to deliver high-quality software solutions.'
-  // },
-  // {
-  //   id:6,
-  //   category: 'experience',
-  //   icon: <FaBriefcase />,
-  //   year:'2020 - 2022',
-  //   title:'Junior Software Developer',
-  //   desc:'Worked as a Junior Software Developer at Yana Software Private Limited focusing on developing and maintaining web applications using Java and Spring Boot. Collaborated with cross-functional teams to deliver high-quality software solutions.'
-  // },
-  // {
-  //   id:7,
-  //   category: 'experience',
-  //   icon: <FaBriefcase />,
-  //   year:'2017',
-  //   title:'Senior Java Full Stack Developer at Caterpillar',
-  //   desc:'Worked as a Senior Full Stack Java Developer at Caterpillar, focusing on developing and maintaining web applications using Java, Spring Boot, and React. Collaborated with cross-functional teams to deliver high-quality software solutions.'
-  // },
-  // {
-  //   id:8,
-  //   category: 'experience',
-  //   icon: <FaBriefcase />,
-  //   year:'2015',
-  //   title:'Java Full Stack Developer at Atos Global',
-  //   desc:'Worked as a Full Stack Java Developer at Atos Global, focusing on developing and maintaining web applications using Java, Spring Boot, and React. Collaborated with cross-functional teams to deliver high-quality software solutions.'
-  // },
   {
-    id:5,
-    category: 'education',
-    icon: <FaEnvelopeOpen />,
-    year:'2020',
-    title:'Node.js, Express, MongoDB & More: The Complete Bootcamp',
-    desc:'Certified By Jonas schmedtmann'
+    id: 1,
+    category: 'experience',
+    icon: <FaBriefcase />,
+    year: 'March 2026 - Present',
+    title: 'Software Developer (Volunteer) - One Community',
+    desc: `Engineered scalable full-stack features using React.js, Node.js, and MongoDB for the Highest Good Network application. Architected secure JWT authentication and RBAC protocols alongside backend audit logging. Built interactive analytics dashboards tracking 100+ volunteer and financial metrics, and implemented full-text search, server-side pagination, and date-filtering pipelines to minimize query latency.`
   },
   {
-    id:6,
-    category: 'education',
-    icon: <FaEnvelopeOpen />,
-    year:'2020',
-    title:'Modern React with Redux: A Complete Guide',
-    desc:'Certified By Stephen Grider'
+    id: 2,
+    category: 'experience',
+    icon: <FaBriefcase />,
+    year: 'Jan 2024 - May 2025',
+    title: 'Graduate Software Developer - Texas A&M University',
+    desc: `Developed end-to-end event tracking modules using React.js and Express to monitor attendee engagement and attrition in real time. Boosted UI responsiveness via React Query cache coordination, enhanced database throughput through indexing and cursor pagination, and directed the end-to-end delivery of an internal hiring portal that reduced recruitment cycles by 20% while testing REST APIs with Postman.`
   },
   {
-    id:7,
+    id: 3,
     category: 'education',
     icon: <FaEnvelopeOpen />,
-    year:'2023',
-    title:'Java Spring Framework 6 with Spring Boot 3',
-    desc:'Certified By Navin Reddy'
+    year: '2026',
+    title: 'Production Ai agents with Javascript: Langchain & LangGraph',
+    desc: 'Certified By Sangam Mukherjee'
   },
   {
-    id:8,
+    id: 4,
     category: 'education',
     icon: <FaEnvelopeOpen />,
-    year:'2024',
-    title:'Next.js 14 & React - The Complete Guide',
-    desc:'Certified By Maximilian Schwarzmüller'
+    year: '2024',
+    title: 'Next.js 14 & React - The Complete Guide',
+    desc: 'Certified By Maximilian Schwarzmüller'
+  },
+  {
+    id: 5,
+    category: 'education',
+    icon: <FaEnvelopeOpen />,
+    year: '2023',
+    title: 'Java Spring Framework 6 with Spring Boot 3',
+    desc: 'Certified By Navin Reddy'
+  },
+  {
+    id: 6,
+    category: 'education',
+    icon: <FaEnvelopeOpen />,
+    year: '2020',
+    title: 'Modern React with Redux: A Complete Guide',
+    desc: 'Certified By Stephen Grider'
+  },
+  {
+    id: 7,
+    category: 'education',
+    icon: <FaEnvelopeOpen />,
+    year: '2020',
+    title: 'Node.js, Express, MongoDB & More: The Complete Bootcamp',
+    desc: 'Certified By Jonas Schmedtmann'
   }
-
-
-
 ];
 
 export const skills = [
