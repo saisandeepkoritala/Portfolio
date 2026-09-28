@@ -40,8 +40,7 @@ import Theme8 from './assets/orange.png';
 import Theme9 from './assets/green.png';
 import Theme10 from './assets/yellow.png';
 
-import Pic1 from './assets/SAI-1.jpg';
-import Pic2 from './assets/SAI-2.jpg';
+
 import Pic3 from './assets/SAI-3.jpg';
 import Pic4 from './assets/SAI-4.jpg';
 import Pic5 from './assets/SAI-5.jpg';
